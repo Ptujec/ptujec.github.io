@@ -1,7 +1,7 @@
 ---
 title: LaunchBar Actions
 permalink: /launchbar/
-last_modified_at: 2026-07-14T22:00:16.869Z
+last_modified_at: 2026-12-01T21:51:58.419Z
 ---
 
 This is a curated list of actions (extensions) I built for [LaunchBar](https://www.obdev.at/products/launchbar/index.html), the macOS application. If you find bugs, please [create an issue here](https://github.com/Ptujec/LaunchBar/issues/new). For questions and ideas, use the [discussions section on GitHub](https://github.com/Ptujec/LaunchBar/discussions).
@@ -18,6 +18,7 @@ Or simply use [LaunchBar Repo Updates](https://github.com/Ptujec/LaunchBar/tree/
 
 ### Communication
 - [Recent Messages](https://github.com/Ptujec/LaunchBar/tree/master/Recent-Messages#readme)
+- [Recent Calls](https://github.com/Ptujec/LaunchBar/tree/master/Recent-Calls)
 - [Send iMessage to Contact](https://github.com/Ptujec/LaunchBar/tree/master/Send-iMessage-Contact#readme)
 - [Send iMessage](https://github.com/Ptujec/LaunchBar/tree/master/Send-iMessage#readme)
 - [Remove Duplicate Email Addresses](https://github.com/Ptujec/LaunchBar/tree/master/Text-Actions#readme)
